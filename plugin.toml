@@ -1,0 +1,7 @@
+id = "sysmon"
+name = "Sysmon"
+version = "0.1.0"
+contract = "1.22"
+entry = "gui/init.ts"
+description = "Shows the server's CPU and memory usage in the titlebar."
+capabilities = ["server-rpc"]
